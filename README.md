@@ -1,9 +1,9 @@
-﻿# Hasan Adibara â€” GitHub
+﻿# Hasan Adibara  GitHub
 
 Offensive security professional: penetration testing, red team operations, and security team leadership.
 
 **Current:** Pentest Team Lead @ MTN Irancell
-**Background:** 12+ years across web, network, API, and Active Directory security. Before that, secure web development (PHP/Python/C#) â€” which shapes how I test and how I write remediation guidance developers actually accept.
+**Background:** 12+ years across web, network, API, and Active Directory security. Before that, secure web development (PHP/Python/C#)  which shapes how I test and how I write remediation guidance developers actually accept.
 
 ## What I work on
 - Web, network, API, and AD penetration testing (PTES, OWASP WSTG/ASVS, MITRE ATT&CK)
